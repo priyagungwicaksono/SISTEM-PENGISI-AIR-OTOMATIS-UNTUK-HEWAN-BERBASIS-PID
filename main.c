@@ -195,7 +195,7 @@ static void init_all(void) {
     gpio_mode(GPIOC, 13, 1); GPIOC->BSRR = BIT(13);
     gpio_mode(GPIOB, 0, 1);  GPIOB->BSRR = BIT(16);
     gpio_mode(GPIOA, 0, 0);  gpio_pull(GPIOA, 0, 1);
-    gpio_mode(GPIOA, 1, 2);  gpio_af(GPIOA, 1, 1);
+    gpio_mode(GPIOA, 1, 2);  gpio_af(GPIOA, 1, 1);  gpio_pull(GPIOA, 1, 2);
     gpio_mode(GPIOA, 6, 2);  gpio_af(GPIOA, 6, 2);
     gpio_mode(GPIOA, 9, 2);  gpio_af(GPIOA, 9, 7);
 
